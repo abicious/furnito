@@ -11,7 +11,7 @@ import { HomePage } from "./Pages/HomePage";
 import { ShopPage } from "./Pages/ShopPage";
 import { ProductDetailPage } from "./Pages/ProductDetailPage";
 import { CartPage } from "./Pages/CartPage";
-import { CheckoutPage } from "./Pages/CheckoutPage";
+import { CheckoutPage } from "./pages/CheckoutPage";
 import { AboutPage } from "./Pages/AboutPage";
 import { ContactPage } from "./Pages/ContactPage";
 import { WishlistPage } from "./Pages/WishlistPage";
