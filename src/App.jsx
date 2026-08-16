@@ -7,15 +7,16 @@ import Navbar from "./Components/Navbar/Navbar";
 import Footer from "./Components/Footer";
 
 // Pages
-import { HomePage } from "./Pages/HomePage";
-import { ShopPage } from "./Pages/ShopPage";
-import { ProductDetailPage } from "./Pages/ProductDetailPage";
-import { CartPage } from "./Pages/CartPage";
+// Pages (Fixed all paths to lowercase "./pages/")
+import { HomePage } from "./pages/HomePage";
+import { ShopPage } from "./pages/ShopPage";
+import { ProductDetailPage } from "./pages/ProductDetailPage";
+import { CartPage } from "./pages/CartPage";
 import { CheckoutPage } from "./pages/CheckoutPage";
-import { AboutPage } from "./Pages/AboutPage";
-import { ContactPage } from "./Pages/ContactPage";
-import { WishlistPage } from "./Pages/WishlistPage";
-import { NotFoundPage } from "./Pages/NotFoundPage";
+import { AboutPage } from "./pages/AboutPage";
+import { ContactPage } from "./pages/ContactPage";
+import { WishlistPage } from "./pages/WishlistPage";
+import { NotFoundPage } from "./pages/NotFoundPage";
 
 // Global Contexts
 export const CartContext = createContext();
